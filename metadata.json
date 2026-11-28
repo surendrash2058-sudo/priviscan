@@ -1,0 +1,6 @@
+{
+  "name": "PriviScan",
+  "description": "Pre-sharing privacy protection checkpoint. Scan photos, PDFs, and text locally for sensitive data, visual risks, and GPS metadata before sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
